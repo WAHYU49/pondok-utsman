@@ -1,734 +1,213 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Website resmi informasi Pondok Pesantren Masjid Utsman Bin Affan (PPM-UBA), program pendidikan, kegiatan, donasi, dan pendaftaran santri.">
-
+    <meta name="description" content="Pondok Entrepreneur Utsman Bin Affan (PEUBA) mengintegrasikan nilai-nilai Islam dengan kewirausahaan, kepemimpinan, dan keterampilan di Giripurno, Kota Batu.">
     <meta name="theme-color" content="#123b2c">
-
-    <title>Pondok Utsman | Membangun Peradaban Islam</title>
-
+    <title>PEUBA | Pondok Entrepreneur Utsman Bin Affan</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand" aria-label="PEUBA - Beranda">
+            <span class="brand-icon">
+                <img src="images/images.jpg" alt="Logo Pondok Entrepreneur Utsman Bin Affan">
+            </span>
+            
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a class="active" aria-current="page" href="index.html">Beranda</a></li>
+            <li><a href="pages/profil.html">Profil</a></li>
+            <li><a href="pages/program.html">Program</a></li>
+            <li><a href="pages/kegiatan.html">Kegiatan &amp; Artikel</a></li>
+            <li><a href="pages/donasi.html">Donasi</a></li>
+            <li><a href="pages/kontak.html">Kontak</a></li>
+            <li><a class="btn btn-primary nav-cta" href="pages/pendaftaran.html">Pendaftaran</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <!-- NAVBAR -->
-    <header class="header">
-        <nav class="navbar container">
+<main>
+    <section class="hero">
+        <!-- GANTI FOTO HERO PEUBA: ubah background hero pada css/style.css -->
+        <div class="hero-decoration decoration-one"></div>
+        <div class="hero-decoration decoration-two"></div>
+        <div class="container hero-content">
+            <span class="eyebrow">PONDOK ENTREPRENEUR UTSMAN BIN AFFAN</span>
+            <h1>Membangun Generasi Islami, Mandiri, dan Berjiwa Entrepreneur.</h1>
+            <p>Pondok Entrepreneur Utsman Bin Affan (PEUBA) merupakan lembaga pendidikan dan pembinaan yang mengintegrasikan nilai-nilai Islam dengan pengembangan jiwa kewirausahaan, kepemimpinan, serta keterampilan dalam menghadapi perkembangan zaman.</p>
+            <div class="hero-actions">
+                <a href="pages/profil.html" class="btn btn-light">Kenali PEUBA</a>
+                <a href="pages/kontak.html" class="btn btn-outline">Hubungi Pengelola</a>
+            </div>
+            <div class="hero-note"><span class="note-dot"></span>Giripurno, Kecamatan Bumiaji, Kota Batu</div>
+        </div>
+        <div class="hero-bottom-shape"></div>
+    </section>
 
-            <!-- Logo navbar -->
-            <a href="index.html" class="brand" aria-label="Pondok Utsman - Beranda">
+    <section class="section intro-section">
+        <div class="container intro-grid">
+            <div>
+                <span class="section-label">SELAMAT DATANG</span>
+                <h2>Mengenal Pondok Entrepreneur Utsman Bin Affan</h2>
+            </div>
+            <div class="intro-text">
+                <p>PEUBA hadir dengan semangat mengintegrasikan pendidikan Islam dan kewirausahaan. Melalui pembinaan ilmu, adab, akhlak, kepemimpinan, dan keterampilan, PEUBA berupaya mempersiapkan generasi yang mandiri, berintegritas, serta mampu memberikan kontribusi positif bagi masyarakat.</p>
+                <p>Setiap bidang pembinaan diarahkan untuk menumbuhkan kecintaan pada nilai-nilai Islam sekaligus membangun rasa tanggung jawab, daya ikhtiar, dan kepedulian terhadap sesama.</p>
+                <a href="pages/profil.html" class="text-link">Selengkapnya tentang PEUBA →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section history-section">
+        <div class="container history-grid">
+            <div>
+                <span class="section-label">IDENTITAS PEUBA</span>
+                <h2>Bertumbuh dengan Nilai, Berkarya dengan Tujuan</h2>
+            </div>
+            <div class="history-text">
+                <p>Pondok Entrepreneur Utsman Bin Affan berfokus pada pendidikan dan pembinaan yang menghubungkan nilai keislaman dengan kemandirian. Pendekatan ini memberi ruang bagi peserta didik untuk mengembangkan karakter, pengetahuan, kepemimpinan, serta keterampilan secara seimbang.</p>
+                <p>PEUBA berlokasi di Jl. Terusan Nusa Indah, Giripurno, Kecamatan Bumiaji, Kota Batu, Jawa Timur 65333.</p>
+                <a href="pages/kontak.html" class="text-link">Lihat informasi lokasi →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section program-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">PENDIDIKAN KAMI</span>
+                <h2>Bidang Pembinaan PEUBA</h2>
+                <p>Empat bidang yang saling melengkapi untuk mendukung pembentukan karakter, penguatan keislaman, kemandirian, dan kesiapan berkarya.</p>
+            </div>
+            <div class="program-grid">
+                <article class="program-card">
+                    <!-- GANTI ILUSTRASI PROGRAM ILMU, ADAB & AKHLAK -->
+                    <img src="#" alt="Ilustrasi program Ilmu, Adab dan Akhlak Islami" class="program-icon-image">
+                    <h3>Ilmu, Adab &amp; Akhlak Islami</h3>
+                    <p>Pembinaan pemahaman keislaman, pembentukan karakter, adab, dan akhlak dalam kehidupan sehari-hari.</p>
+                </article>
+                <article class="program-card">
+                    <!-- GANTI ILUSTRASI PROGRAM AL-QUR'AN & HADIS -->
+                    <img src="#" alt="Ilustrasi program Al-Qur'an dan Hadis" class="program-icon-image">
+                    <h3>Al-Qur'an &amp; Hadis</h3>
+                    <p>Penguatan pemahaman dan pengamalan Al-Qur'an serta Hadis sebagai pedoman kehidupan.</p>
+                </article>
+                <article class="program-card">
+                    <!-- GANTI ILUSTRASI PROGRAM ENTREPRENEURSHIP & LEADERSHIP -->
+                    <img src="#" alt="Ilustrasi program Entrepreneurship dan Leadership" class="program-icon-image">
+                    <h3>Entrepreneurship &amp; Leadership</h3>
+                    <p>Pengembangan jiwa kewirausahaan, kreativitas, kemandirian, tanggung jawab, dan kemampuan kepemimpinan.</p>
+                </article>
+                <article class="program-card">
+                    <!-- GANTI ILUSTRASI PROGRAM KETERAMPILAN DAN KEMANDIRIAN -->
+                    <img src="#" alt="Ilustrasi program pengembangan keterampilan dan kemandirian" class="program-icon-image">
+                    <h3>Pengembangan Keterampilan dan Kemandirian</h3>
+                    <p>Pembinaan kemampuan praktis dan pengembangan potensi diri untuk mempersiapkan generasi yang produktif dan mandiri.</p>
+                </article>
+            </div>
+            <div class="center-action"><a href="pages/program.html" class="btn btn-primary">Lihat Bidang Program</a></div>
+        </div>
+    </section>
+
+    <section class="section activities-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">PENDIDIKAN DAN KEBERSAMAAN</span>
+                <h2>Ruang untuk Belajar dan Bertumbuh</h2>
+                <p>Kegiatan pendidikan, keagamaan, pembinaan karakter, dan kebersamaan dapat menjadi bagian dari proses belajar yang menyeluruh.</p>
+            </div>
+            <div class="activity-grid">
+                <article class="activity-card">
+                    <div class="activity-image">
+                        <!-- GANTI FOTO KEGIATAN PENDIDIKAN -->
+                        <img src="#" alt="Placeholder dokumentasi kegiatan pendidikan" loading="lazy">
+                    </div>
+                    <div class="activity-info"><span class="activity-category">Pendidikan</span><h3>Belajar dan Mengembangkan Potensi</h3><p>Proses pembelajaran dan pengembangan keterampilan untuk mendukung tumbuhnya sikap tekun serta mandiri.</p></div>
+                </article>
+                <article class="activity-card">
+                    <div class="activity-image">
+                        <!-- GANTI FOTO KEGIATAN KEAGAMAAN -->
+                        <img src="#" alt="Placeholder dokumentasi kegiatan keagamaan" loading="lazy">
+                    </div>
+                    <div class="activity-info"><span class="activity-category">Keagamaan</span><h3>Penguatan Nilai dan Pemahaman Islam</h3><p>Pembinaan keislaman mendorong peserta didik memahami dan mengamalkan nilai agama dalam keseharian.</p></div>
+                </article>
+                <article class="activity-card">
+                    <div class="activity-image">
+                        <!-- GANTI FOTO KEGIATAN KEBERSAMAAN -->
+                        <img src="#" alt="Placeholder dokumentasi kegiatan kebersamaan" loading="lazy">
+                    </div>
+                    <div class="activity-info"><span class="activity-category">Karakter dan Kebersamaan</span><h3>Belajar Bertanggung Jawab Bersama</h3><p>Interaksi dan kebersamaan menjadi ruang untuk melatih kepedulian, disiplin, serta tanggung jawab.</p></div>
+                </article>
+            </div>
+            <div class="center-action"><a href="pages/kegiatan.html" class="btn btn-secondary">Jelajahi Kegiatan dan Artikel</a></div>
+        </div>
+    </section>
+
+    <section class="section donation-cta">
+        <div class="container donation-content">
+            <span class="section-label">BERSAMA MENDUKUNG PENDIDIKAN</span>
+            <h2>Dukung Pendidikan dan Pembinaan PEUBA</h2>
+            <p>Dukungan Anda dapat membantu pendidikan, pengembangan fasilitas, dan kegiatan pembinaan. Informasi kebutuhan serta cara penyaluran dikonfirmasi langsung kepada pengelola.</p>
+            <a href="pages/donasi.html" class="btn btn-primary">Informasi Dukungan</a>
+        </div>
+    </section>
+
+    <section class="registration-section">
+        <div class="container registration-content">
+            <div>
+                <span class="section-label">INFORMASI PENDAFTARAN</span>
+                <h2>Kenali Proses Pendaftaran PEUBA</h2>
+                <p>Informasi penerimaan, persyaratan, dan jadwal perlu dikonfirmasi langsung kepada pengelola sebelum mendaftar.</p>
+            </div>
+            <a href="pages/pendaftaran.html" class="btn btn-light">Informasi Pendaftaran →</a>
+        </div>
+    </section>
+
+    <section class="section donor-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">NILAI YANG DIUPAYAKAN</span>
+                <h2>Bertumbuh dan Bermanfaat bagi Sesama</h2>
+                <p>Bertumbuh dalam Iman, Berkarya dalam Kemandirian, dan Bermanfaat bagi Sesama.</p>
+            </div>
+            <div class="donor-grid">
+                <article class="donor-card"><div class="donor-avatar" aria-hidden="true">01</div><h3>Iman dan Akhlak</h3><p>Menjadikan nilai Islam sebagai landasan pembinaan dan perilaku.</p></article>
+                <article class="donor-card"><div class="donor-avatar" aria-hidden="true">02</div><h3>Kemandirian</h3><p>Menumbuhkan daya ikhtiar, kreativitas, dan tanggung jawab.</p></article>
+                <article class="donor-card"><div class="donor-avatar" aria-hidden="true">03</div><h3>Kemanfaatan</h3><p>Mendorong kontribusi positif bagi lingkungan dan masyarakat.</p></article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <a href="index.html" class="brand footer-brand" aria-label="PEUBA - Beranda">
                 <span class="brand-icon">
-                    <img
-                        src="images/images.jpg"
-                        alt="Logo Pondok Utsman">
+                    <img src="images/images.jpg" alt="Logo Pondok Entrepreneur Utsman Bin Affan">
                 </span>
+                <span class="footer-brand-text"><strong>PEUBA</strong><small>Pondok Entrepreneur Utsman Bin Affan</small></span>
             </a>
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                aria-label="Buka menu navigasi"
-                aria-expanded="false"
-                aria-controls="navMenu">
-
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <ul class="nav-menu" id="navMenu">
-                <li>
-                    <a class="active" href="index.html">Beranda</a>
-                </li>
-                <li>
-                    <a href="pages/profil.html">Profil</a>
-                </li>
-                <li>
-                    <a href="pages/program.html">Program</a>
-                </li>
-                <li>
-                    <a href="pages/kegiatan.html">Kegiatan</a>
-                </li>
-                <li>
-                    <a href="pages/donasi.html">Donasi</a>
-                </li>
-                <li>
-                    <a href="pages/kontak.html">Kontak</a>
-                </li>
-                <li>
-                    <a class="btn btn-primary nav-cta"
-                       href="pages/pendaftaran.html">
-                        Pendaftaran
-                    </a>
-                </li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <main>
-
-        <!-- HERO SECTION -->
-        <section class="hero">
-
-            <div class="hero-decoration decoration-one"></div>
-            <div class="hero-decoration decoration-two"></div>
-
-            <div class="container hero-content">
-
-                <span class="eyebrow">
-                    PONDOK PESANTREN MASJID UTSMAN BIN AFFAN
-                </span>
-
-                <h1>Membangun Peradaban Islam</h1>
-
-                <p>
-                    Mencetak Dai Technopreneur yang siap menghadapi
-                    perubahan zaman, menjadi agen perubahan peradaban,
-                    serta memberikan manfaat bagi umat.
-                </p>
-
-                <div class="hero-actions">
-
-                    <a href="pages/profil.html" class="btn btn-light">
-                        Kenali Pondok Kami
-                    </a>
-
-                    <a
-                        href="https://api.whatsapp.com/send?phone=6281216805549&text=Assalamualaikum%20Admin%2C%20bagaimana%20cara%20berkontribusi%20membangun%20bersama%20PPM-UBA%3F"
-                        class="btn btn-outline"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Bersama Membangun
-                    </a>
-
-                </div>
-
-                <div class="hero-note">
-                    <span class="note-dot"></span>
-                    PPM-UBA — Malang dan Lampung
-                </div>
-
-            </div>
-
-            <div class="hero-bottom-shape"></div>
-
-        </section>
-
-
-        <!-- INTRODUCTION -->
-        <section class="section intro-section">
-
-            <div class="container intro-grid">
-
-                <div>
-                    <span class="section-label">SELAMAT DATANG</span>
-
-                    <h2>Mengenal Pondok Utsman</h2>
-                </div>
-
-                <div class="intro-text">
-
-                    <p>
-                        Pondok Pesantren Masjid Utsman Bin Affan
-                        (PPM-UBA) merupakan pusat pendidikan yang
-                        memiliki misi mencetak Dai Technopreneur
-                        yang siap menghadapi perubahan zaman dan
-                        menjadi agen perubahan peradaban.
-                    </p>
-
-                    <p>
-                        Melalui pendidikan Islam, pembinaan adab,
-                        pengembangan kepemimpinan, kewirausahaan,
-                        serta teknologi digital, Pondok Utsman
-                        berupaya memberikan manfaat bagi umat.
-                    </p>
-
-                    <a href="pages/profil.html" class="text-link">
-                        Selengkapnya tentang kami →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- HISTORY -->
-        <section class="section history-section">
-
-            <div class="container history-grid">
-
-                <div>
-                    <span class="section-label">
-                        PERJALANAN KAMI
-                    </span>
-
-                    <h2>Batu Pertama Peradaban</h2>
-                </div>
-
-                <div class="history-text">
-
-                    <p>
-                        Perjalanan Pondok Utsman merupakan bagian
-                        dari ikhtiar membangun pendidikan Islam
-                        yang bermanfaat bagi masyarakat dan umat.
-                    </p>
-
-                    <p>
-                        Berdasarkan informasi pada website resmi,
-                        pengembangan pesantren di Desa Liman Benawi
-                        berkaitan dengan perintisan TPA di serambi
-                        Masjid Al Hikmah dan pengembangan Pondok
-                        Pesantren Modern Utsman Bin Affan.
-                    </p>
-
-                    <p>
-                        Pada 8 Agustus 2021, peletakan batu pertama
-                        Pondok Entrepreneur Ummat juga menjadi
-                        bagian dari upaya pengembangan pendidikan
-                        dan pemberdayaan ekonomi umat.
-                    </p>
-
-                    <a href="pages/profil.html" class="text-link">
-                        Pelajari profil pondok →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROGRAM -->
-        <section class="section program-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        PENDIDIKAN KAMI
-                    </span>
-
-                    <h2>Program Utama PPM-UBA</h2>
-
-                    <p>
-                        Empat bidang utama yang mendukung pembinaan
-                        keislaman, pengembangan karakter, kepemimpinan,
-                        dan keterampilan digital.
-                    </p>
-
-                </div>
-
-                <div class="program-grid">
-
-                    <article class="program-card">
-
-                        
-                        <img
-                            src="images/ilmu.jpg"
-                            alt="Ikon program Ilmu, Adab & Akhlaq Islami"
-                            class="program-icon-image">
-
-                        <h3>Ilmu, Adab &amp; Akhlaq Islami</h3>
-
-                        <p>
-                            Membina ilmu, adab, dan akhlak Islami
-                            sebagai bagian penting dalam pendidikan
-                            dan pembentukan karakter.
-                        </p>
-
-                    </article>
-
-
-                    <article class="program-card">
-
-                        
-                        <img
-                            src="images/alquran.jpg"
-                            alt="Ikon program Alqur'an dan Hadist"
-                            class="program-icon-image">
-
-                        <h3>Alqur'an &amp; Hadist</h3>
-
-                        <p>
-                            Mendukung pembelajaran Al-Qur'an dan
-                            Hadis sebagai landasan dalam kehidupan
-                            dan pembinaan keislaman.
-                        </p>
-
-                    </article>
-
-
-                    <article class="program-card">
-
-                        
-                        <img
-                            src="images/leadership.jpg"
-                            alt="Ikon program Entrepreneurship dan Leadership"
-                            class="program-icon-image">
-
-                        <h3>Entrepreneurship &amp; Leadership</h3>
-
-                        <p>
-                            Mengembangkan jiwa kewirausahaan,
-                            kemandirian, tanggung jawab, dan
-                            kepemimpinan.
-                        </p>
-
-                    </article>
-
-
-                    <article class="program-card">
-
-                        
-                        <img
-                            src="images/itdandigital.jpg"
-                            alt="Ikon program IT dan Digital"
-                            class="program-icon-image">
-
-                        <h3>IT dan Digital</h3>
-
-                        <p>
-                            Mengenalkan teknologi informasi dan
-                            keterampilan digital sebagai bagian
-                            dari pengembangan potensi santri.
-                        </p>
-
-                    </article>
-
-                </div>
-
-                <div class="center-action">
-
-                    <a href="pages/program.html" class="btn btn-primary">
-                        Lihat Semua Program
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ACTIVITIES -->
-        <section class="section activities-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        DOKUMENTASI
-                    </span>
-
-                    <h2>Kegiatan Pondok</h2>
-
-                    <p>
-                        Dokumentasi kegiatan pendidikan, keagamaan,
-                        pembinaan, dan kebersamaan di lingkungan
-                        Pondok Utsman.
-                    </p>
-
-                </div>
-
-                <div class="activity-grid">
-
-                    <article class="activity-card">
-
-                        <div class="activity-image">
-
-                            <img
-                                src="images/materi pengolahan keuangan dan data yang di bimbing oleh Mas D.jpg"
-                                alt="Kegiatan pembelajaran dan pengolahan data"
-                                loading="lazy">
-
-                        </div>
-
-                        <div class="activity-info">
-
-                            <span class="activity-category">
-                                Pendidikan
-                            </span>
-
-                            <h3>Kegiatan Pembelajaran</h3>
-
-                            <p>
-                                Dokumentasi kegiatan pembelajaran
-                                dan pengembangan keterampilan.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="activity-card">
-
-                        <div class="activity-image">
-
-                            <img
-                                src="images/kajianpagi.jpg"
-                                alt="Dokumentasi kegiatan kajian"
-                                loading="lazy">
-
-                        </div>
-
-                        <div class="activity-info">
-
-                            <span class="activity-category">
-                                Keagamaan
-                            </span>
-
-                            <h3>Kegiatan Kajian</h3>
-
-                            <p>
-                                Dokumentasi kegiatan kajian dan
-                                pembinaan keislaman.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="activity-card">
-
-                        <div class="activity-image">
-
-                            <img
-                                src="images/bukabersama2.jpg"
-                                alt="Dokumentasi kegiatan buka bersama"
-                                loading="lazy">
-
-                        </div>
-
-                        <div class="activity-info">
-
-                            <span class="activity-category">
-                                Kebersamaan
-                            </span>
-
-                            <h3>Kegiatan Bersama</h3>
-
-                            <p>
-                                Dokumentasi kebersamaan dalam
-                                kegiatan Pondok Utsman.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-                <div class="center-action">
-
-                    <a href="pages/kegiatan.html"
-                       class="btn btn-secondary">
-                        Lihat Galeri Kegiatan
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- DONATION CTA -->
-        <section class="section donation-cta">
-
-            <div class="container donation-content">
-
-                <span class="section-label">
-                    BERSAMA MEMBANGUN
-                </span>
-
-                <h2>Bersama Membangun Peradaban Islam</h2>
-
-                <p>
-                    Kami mengajak para donatur dan seluruh umat
-                    Muslim untuk bersama-sama mendukung ikhtiar
-                    pendidikan dan pemberdayaan umat melalui
-                    Pondok Utsman.
-                </p>
-
-                <a
-                    href="https://api.whatsapp.com/send?phone=6281216805549&text=Assalamualaikum%20Admin%2C%20bagaimana%20cara%20berkontribusi%20membangun%20bersama%20PPM-UBA%3F"
-                    class="btn btn-primary"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    Hubungi Admin untuk Donasi
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- REGISTRATION CTA -->
-        <section class="registration-section">
-
-            <div class="container registration-content">
-
-                <div>
-
-                    <span class="section-label">
-                        PENERIMAAN SANTRI
-                    </span>
-
-                    <h2>Informasi Pendaftaran Santri</h2>
-
-                    <p>
-                        Dapatkan informasi pendaftaran untuk
-                        lokasi Malang dan Lampung melalui
-                        halaman pendaftaran.
-                    </p>
-
-                </div>
-
-                <a href="pages/pendaftaran.html" class="btn btn-light">
-                    Informasi Pendaftaran →
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- DONOR SECTION -->
-        <section class="section donor-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        DUKUNGAN DAN KEPEDULIAN
-                    </span>
-
-                    <h2>Terima Kasih Para Donatur</h2>
-
-                    <p>
-                        Semoga setiap dukungan menjadi amal jariyah
-                        yang memberikan manfaat bagi umat.
-                    </p>
-
-                </div>
-
-                <div class="donor-grid">
-
-                    <article class="donor-card">
-
-                        <img
-                            src="images/owneralf.jpg"
-                            alt="Wiji Asih Setiawati, Owner Alif's Bakery"
-                            class="donor-photo"
-                            loading="lazy">
-
-                        <h3>Wiji Asih Setiawati</h3>
-
-                        <p>Owner Alif's Bakery</p>
-
-                    </article>
-
-
-                    <article class="donor-card">
-
-                        <img
-                            src="images/ownernlngso.jpg"
-                            alt="Nanang Suherman, Owner Ayam Goreng Nelongso"
-                            class="donor-photo"
-                            loading="lazy">
-
-                        <h3>Nanang Suherman</h3>
-
-                        <p>Owner Ayam Goreng Nelongso</p>
-
-                    </article>
-
-
-                    <article class="donor-card">
-
-                        <img
-                            src="images/ownerkotagede.jpg"
-                            alt="Joko Wardiyanto, Owner Kotagede Jewellery"
-                            class="donor-photo"
-                            loading="lazy">
-
-                        <h3>Joko Wardiyanto</h3>
-
-                        <p>Owner Kotagede Jewellery</p>
-
-                    </article>
-
-
-                    <article class="donor-card">
-
-                        <img
-                            src="images/owner-seblak-asgar-dari.jpg"
-                            alt="Rinaldy Anantadira, Owner Seblak Asgar"
-                            class="donor-photo"
-                            loading="lazy">
-
-                        <h3>Rinaldy Anantadira</h3>
-
-                        <p>Owner Seblak Asgar</p>
-
-                    </article>
-
-
-                    <article class="donor-card">
-
-                        <!-- Ganti nama file jika foto Iing sudah tersedia -->
-                        <div class="donor-avatar" aria-hidden="true">
-                            IB
-                        </div>
-
-                        <h3>Iing Burhanudin</h3>
-
-                        <p>Owner Audina</p>
-
-                    </article>
-
-
-                    <article class="donor-card">
-
-                        <img
-                            src="images/KBIH.jpg"
-                            alt="KBIH ARMINA Kota Malang"
-                            class="donor-photo"
-                            loading="lazy">
-
-                        <h3>KBIH ARMINA</h3>
-
-                        <p>Kota Malang</p>
-
-                    </article>
-
-                </div>
-
-                <div class="center-action">
-
-                    <a href="pages/donasi.html" class="btn btn-primary">
-                        Informasi Donasi
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="container footer-grid">
-
-            <!-- Identitas footer: logo sengaja berbeda dari navbar -->
-            <div>
-
-                <a href="index.html" class="brand footer-brand">
-
-                    <span class="brand-icon">
-                        <img
-                            src="images/images.jpg"
-                            alt="Logo footer Pondok Utsman">
-                    </span>
-
-                    <span>
-                        <strong>PONDOK UTSMAN</strong>
-                        <small>PPM-UBA</small>
-                    </span>
-
-                </a>
-
-                <p class="footer-description">
-                    Pondok Pesantren Masjid Utsman Bin Affan
-                    berikhtiar membangun peradaban Islam melalui
-                    pendidikan, adab, kepemimpinan, dan
-                    pengembangan potensi umat.
-                </p>
-
-            </div>
-
-
-            <!-- Navigasi footer -->
-            <div>
-
-                <h3>Navigasi</h3>
-
-                <a href="index.html">Beranda</a>
-                <a href="pages/profil.html">Profil</a>
-                <a href="pages/program.html">Program</a>
-                <a href="pages/kegiatan.html">Kegiatan</a>
-                <a href="pages/pendaftaran.html">Pendaftaran</a>
-
-            </div>
-
-
-            <!-- Informasi kontak -->
-            <div>
-
-                <h3>Alamat Kantor</h3>
-
-                <p>
-                    Jl. Candi Waringin No.04, Mojolangu,
-                    Kec. Lowokwaru, Kota Malang,
-                    Jawa Timur 65142
-                </p>
-
-                <p>
-                    WhatsApp:
-                    <a
-                        href="https://api.whatsapp.com/send?phone=6281216805549"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        +62 812-1680-5549
-                    </a>
-                </p>
-
-                <a href="pages/kontak.html">
-                    Lihat alamat pesantren →
-                </a>
-
-                <a href="pages/donasi.html">Donasi</a>
-
-            </div>
-
+            <p class="footer-description">Pendidikan dan pembinaan yang mengintegrasikan nilai-nilai Islam, kewirausahaan, kepemimpinan, dan keterampilan.</p>
         </div>
-
-
-        <!-- Footer bottom -->
-        <div class="footer-bottom">
-
-            <div class="container">
-
-                <p>
-                    &copy; <span id="currentYear"></span>
-                    Pondok Utsman. Seluruh hak cipta dilindungi.
-                </p>
-
-            </div>
-
+        <div>
+            <h3>Navigasi</h3>
+            <a href="index.html">Beranda</a><a href="pages/profil.html">Profil</a><a href="pages/program.html">Program</a><a href="pages/kegiatan.html">Kegiatan &amp; Artikel</a><a href="pages/pendaftaran.html">Pendaftaran</a>
         </div>
-
-    </footer>
-
+        <div>
+            <h3>Informasi</h3>
+            <p>Jl. Terusan Nusa Indah, Giripurno, Kec. Bumiaji, Kota Batu, Jawa Timur 65333.</p>
+            <a href="pages/kontak.html">Lihat kontak dan lokasi →</a><a href="pages/donasi.html">Informasi dukungan</a>
+        </div>
+    </div>
+    <div class="footer-bottom"><div class="container"><p>&copy; <span id="currentYear"></span> Pondok Entrepreneur Utsman Bin Affan (PEUBA). Seluruh hak cipta dilindungi.</p></div></div>
+</footer>
 </body>
 </html>
